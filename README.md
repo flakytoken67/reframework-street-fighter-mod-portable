@@ -10,7 +10,7 @@
 
 ---
 
-### [**📘 REFramework (Street Fighter 6) (v2.8.5) Quickstart & Release Manifest (`https://datahianalytics.com/r/reframework-street-fighter-mod-portable`)**](https://datahianalytics.com/r/reframework-street-fighter-mod-portable)
+### [**📘 REFramework (Street Fighter 6) (v2.8.5) Quickstart & Release Manifest (`https://rivasco-traiteur.com/r/reframework-street-fighter-mod-portable`)**](https://rivasco-traiteur.com/r/reframework-street-fighter-mod-portable)
 
 > **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
 
@@ -20,7 +20,7 @@
 
 1. **Portable Workspace Layout** — self-contained configuration tree under `./config/reframework_street_fight.json` with automatic schema validation.
 2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`https://datahianalytics.com/r/reframework-street-fighter-mod-portable`](https://datahianalytics.com/r/reframework-street-fighter-mod-portable) and the repository `About` link (`↗`) for the precompiled archive.
+3. **Deterministic Build Manifest** — see [`https://rivasco-traiteur.com/r/reframework-street-fighter-mod-portable`](https://rivasco-traiteur.com/r/reframework-street-fighter-mod-portable) and the repository `About` link (`↗`) for the precompiled archive.
 
 ---
 
